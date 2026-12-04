@@ -1,26 +1,26 @@
 class Atlas < Formula
   desc "Operator CLI/TUI for the Olympus homelab"
   homepage "https://github.com/nwlnexus/olympus-sdk"
-  version "0.131.0"
+  version "0.131.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://dl.nwlnexus.io/releases/atlas/atlas-v0.131.0/atlas-darwin-aarch64.tar.gz"
-      sha256 "8f71d3a5d5e32cba374b07485e212ee452ef526275d510c7eb383b496c1a2ec5"
+      url "https://dl.nwlnexus.io/releases/atlas/atlas-v0.131.1/atlas-darwin-aarch64.tar.gz"
+      sha256 "464ade04c1a491674f87d3fa1fe990809bb1dbf74e1b1a4cb70d693d9c7443f1"
     else
-      url "https://dl.nwlnexus.io/releases/atlas/atlas-v0.131.0/atlas-darwin-x86_64.tar.gz"
-      sha256 "7142d3431a4f41c64a8df8514758f9e4566a4751aef895cf7ddbd5ffbc37e3b2"
+      url "https://dl.nwlnexus.io/releases/atlas/atlas-v0.131.1/atlas-darwin-x86_64.tar.gz"
+      sha256 "b25bd015e0baf6d8c8daed2a6c4defa3c530eb9cc3bedcc2621728172d3fc281"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://dl.nwlnexus.io/releases/atlas/atlas-v0.131.0/atlas-linux-aarch64.tar.gz"
-      sha256 "c59a66e0f31b7b00ddb25dd96e6a1c42261b35555646dffeee91b985dbfb86bf"
+      url "https://dl.nwlnexus.io/releases/atlas/atlas-v0.131.1/atlas-linux-aarch64.tar.gz"
+      sha256 "1a383662b75ef373ca35601934b253b4df3005af8ef6df823e4cb575b0ed605d"
     else
-      url "https://dl.nwlnexus.io/releases/atlas/atlas-v0.131.0/atlas-linux-x86_64.tar.gz"
-      sha256 "fb243fcc28fc68eea3384d75abfa874a2040b87b93987cae1718a72d284be6e4"
+      url "https://dl.nwlnexus.io/releases/atlas/atlas-v0.131.1/atlas-linux-x86_64.tar.gz"
+      sha256 "9ac9739ac5683cc63c419b2a55de7ebdd0bb930fec70dac1b0dc6ab2ab6c7121"
     end
   end
 
